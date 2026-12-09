@@ -2,7 +2,7 @@
 
 **Research prototype for exploring complementary information across Wikipedia language editions.**
 
-[Paper](https://arxiv.org/abs/2505.24195) · [Bundled article data](json/) · [Original development notes](docs/development-notes.md)
+[Paper](https://arxiv.org/abs/2505.24195) · [Research guide](https://yuxuan.world/research/papers/wikigap/) · [Bundled article data](json/) · [Original development notes](docs/development-notes.md)
 
 WikiGap surfaces information from Chinese, French, and Russian Wikipedia alongside an English article. The paper studies this interface with 21 participants; see the paper for the study design, results, and limitations.
 
