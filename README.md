@@ -74,6 +74,13 @@ node tools/verify-fixtures.mjs
 
 This dependency-free check validates manifest-referenced files, JavaScript syntax, bundled JSON structure, and the real `fetchFacts()` loader in an isolated VM using local fixtures. It also checks a supported and an unsupported article. It makes no network requests, does not access browser data, and does not install the extension. It is not a live Chrome or current-Wikipedia end-to-end test.
 
+## Related evaluations
+
+- [Information Asymmetry across Language Varieties (LREC 2026)](https://aclanthology.org/2026.lrec-1.100/) cites WikiGap and introduces [WiLoVa-QA](https://github.com/mainlp/WiLoVa-QA). The benchmark tests questions whose answers appear in the Cantonese or Bavarian Wikipedia article and are absent from its Mandarin or German counterpart. It evaluates both closed-book answers and answers given article context.
+- [Location Not Found (ACL 2026)](https://aclanthology.org/2026.acl-long.1344/) cites WikiGap when motivating tests of which locale a model defaults to. Its [LocQA dataset](https://github.com/google-research-datasets/locqa) contains ambiguous questions with answers that vary by location.
+
+WikiGap's bundled fixtures support the reader-interface demo. WiLoVa-QA and LocQA provide question-answering datasets for the separate tasks described in their papers.
+
 ## Citation
 
 Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff). The BibTeX below cites the [arXiv preprint](https://arxiv.org/abs/2505.24195).
