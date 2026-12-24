@@ -96,3 +96,7 @@ Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
   url={https://arxiv.org/abs/2505.24195}
 }
 ```
+
+---
+
+*For the full BibTeX bibliography and machine-readable citation index of Yuxuan Zhang's papers, see [`reacher-z/citation`](https://github.com/reacher-z/citation) and [yuxuan.world/citation](https://yuxuan.world/citation/).*
