@@ -10,6 +10,16 @@ This repository contains a Manifest V3 Chrome extension, version 0.4. Its active
 
 > Before installing: this prototype records some interactions and selected text in page-origin local storage. Use a dedicated test browser profile and non-sensitive browsing. Read [Permissions and interaction logs](#permissions-and-interaction-logs); hiding the panel is not a privacy switch.
 
+## For Wikipedia editors and translation classes
+
+Can a translation preserve a fact and still leave something out? Open the [Biryani example](json/Biryani.json) in your browser. No extension is needed.
+
+1. Find the first Russian entry under `виды бирьяни`. Compare `fact.original` with `fact.fact_aligned_sentence`.
+2. The longer sentence also says where the dish is widespread. Does the English translation reflect the extracted fact or the whole sentence?
+3. Check the linked Russian article and the [English article](https://en.wikipedia.org/wiki/Biryani) for the same claim in different words. Record the revision dates and look for a reliable source before proposing an edit.
+
+**课堂讨论** · 如果英文版用另一种说法表达了同一件事，你会怎样区分翻译省略和条目缺失？请列出两个版本的原句和出处。
+
 ## Try the bundled demo
 
 No Python server, npm build, model download, or API key is needed for the checked-in extension.
